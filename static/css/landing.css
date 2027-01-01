@@ -1,0 +1,183 @@
+/* ------------------------------------------------------------------ */
+/* Landing page — hero                                                 */
+/* Loaded after style.css; overrides the older two-column hero rules.  */
+/* ------------------------------------------------------------------ */
+
+.hero {
+    --hero-green: #459a74;
+    display: block;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 4.5rem;
+    text-align: center;
+}
+
+.hero-inner { display: flex; flex-direction: column; align-items: center; }
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    background: #e6f4ee;
+    color: #2f6b4f;
+    border: 1px solid #bfe2d0;
+    font-size: clamp(0.85rem, 1.9vw, 1.3rem);
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    padding: 0.55rem 1.5rem;
+    border-radius: 999px;
+    margin-bottom: 3rem;
+}
+
+.hero-badge-dot {
+    width: 0.6em;
+    height: 0.6em;
+    border-radius: 50%;
+    background: var(--hero-green);
+}
+
+.hero-title {
+    font-family: var(--font-body);
+    font-size: clamp(2.5rem, 7vw, 4.75rem);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    margin-bottom: 2rem;
+}
+
+.hero-title-accent { color: var(--hero-green); }
+
+.hero-subtitle {
+    font-size: clamp(1.05rem, 2.5vw, 1.75rem);
+    line-height: 1.6;
+    color: #666;
+    max-width: 720px;
+    margin: 0 0 3.5rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-bottom: 4.5rem;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #111;
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    font-weight: 500;
+    padding: 1.15rem 2.5rem;
+    border-radius: 16px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.hero-btn:hover { background: var(--accent); }
+
+/* Dashboard preview ------------------------------------------------- */
+
+.hero-visual { display: block; }
+
+.dash {
+    background: #f7f6f3;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 1.6rem 1.75rem 1.75rem;
+    text-align: left;
+}
+
+.dash-dots { display: flex; gap: 0.85rem; margin-bottom: 1.5rem; }
+
+.dash-dots span { width: 16px; height: 16px; border-radius: 50%; }
+.dash-dots span:nth-child(1) { background: #e59090; }
+.dash-dots span:nth-child(2) { background: #f0c571; }
+.dash-dots span:nth-child(3) { background: #a8dcc8; }
+
+.dash-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.1rem;
+    margin-bottom: 1.1rem;
+}
+
+.dash-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 1.6rem;
+}
+
+.dash-stat-label { font-size: 1.1rem; color: #8a8a8a; }
+
+.dash-stat-value {
+    font-size: 2.1rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #111;
+}
+
+.dash-stat-note { font-size: 1.1rem; }
+.dash-down { color: #d4483b; }
+.dash-up { color: var(--hero-green); }
+.dash-muted { color: #a8a8a8; }
+
+.dash-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 1.75rem 1.6rem;
+}
+
+.dash-bar-row {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+.dash-bar-label {
+    text-align: right;
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.dash-bar-track {
+    height: 12px;
+    background: #efede6;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.dash-bar { height: 100%; border-radius: 999px; }
+.dash-bar-food { background: #e5a144; }
+.dash-bar-travel { background: #4a86d6; }
+.dash-bar-bills { background: #7f72d2; }
+
+@media (max-width: 720px) {
+    .hero { padding: 3rem 1rem 3rem; }
+    .hero-badge { margin-bottom: 2rem; }
+    .hero-subtitle { margin-bottom: 2rem; }
+    .hero-actions { margin-bottom: 2.5rem; }
+    .hero-btn { padding: 0.9rem 1.75rem; border-radius: 12px; }
+    .dash { padding: 1rem; border-radius: 18px; }
+    .dash-stats { grid-template-columns: 1fr; gap: 0.75rem; }
+    .dash-stat { padding: 1.1rem; }
+    .dash-stat-value { font-size: 1.6rem; }
+    .dash-stat-label, .dash-stat-note { font-size: 0.95rem; }
+    .dash-bar-row { grid-template-columns: 4rem 1fr; gap: 0.9rem; }
+    .dash-bar-label { font-size: 1rem; }
+}
